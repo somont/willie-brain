@@ -1,0 +1,17 @@
+[package]
+name = "willie-brain"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.102"
+arrow-array = "57.3.0"
+arrow-schema = "57.3.0"
+clap = { version = "4.5.60", features = ["derive"] }
+futures = "0.3.32"
+lance-arrow = "2.0.0"
+lancedb = "0.26.2"
+serde = "1.0.228"
+serde_json = "1.0.149"
+tokio = { version = "1.49.0", features = ["full"] }
+tokio-stream = "0.1.18"
